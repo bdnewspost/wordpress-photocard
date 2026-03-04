@@ -1,0 +1,92 @@
+/* Admin Settings Page Styles */
+.pcd-admin-wrap {
+  max-width: 1200px;
+}
+
+.pcd-admin-wrap > .description {
+  font-size: 15px;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.pcd-section-title {
+  margin-top: 40px !important;
+  margin-bottom: 20px !important;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #0073aa;
+  color: #0073aa;
+}
+
+.pcd-logo-preview,
+.pcd-border-preview {
+  margin-top: 15px;
+  padding: 10px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.pcd-logo-preview img,
+.pcd-border-preview img {
+  max-width: 300px;
+  height: auto;
+  display: block;
+  border-radius: 3px;
+}
+
+.pcd-upload-logo,
+.pcd-upload-border {
+  margin-left: 10px;
+}
+
+.form-table th {
+  width: 220px;
+  font-weight: 600;
+}
+
+.form-table td .description {
+  margin-top: 5px;
+  font-style: italic;
+  color: #666;
+}
+
+.pcd-color-picker {
+  max-width: 100px;
+}
+
+.pcd-toggle-label {
+  display: block;
+  margin-top: 10px;
+  padding: 10px;
+  background: #f0f8ff;
+  border-left: 3px solid #0073aa;
+  border-radius: 3px;
+}
+
+.pcd-toggle-label input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.pcd-toggle-label strong {
+  color: #0073aa;
+}
+
+/* Responsive Admin Panel */
+@media (max-width: 782px) {
+  .form-table th,
+  .form-table td {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  .form-table th {
+    padding-bottom: 5px;
+  }
+
+  .pcd-logo-preview img,
+  .pcd-border-preview img {
+    max-width: 100%;
+  }
+}

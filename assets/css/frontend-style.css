@@ -1,0 +1,697 @@
+/* Photocard Download Button Styles */
+.pcd-download-button-wrapper {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.pcd-download-button {
+  display: inline-block;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+
+.pcd-download-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  color: white;
+  opacity: 0.9;
+}
+
+.pcd-download-button:active {
+  transform: translateY(0);
+}
+
+.pcd-download-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Editor Page Styles */
+.pcd-editor-page {
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+  font-family: "Noto Sans Bengali", "SolaimanLipi", Arial, sans-serif;
+}
+
+.pcd-editor-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.pcd-editor-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.pcd-editor-content {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Updated photocard wrapper to properly display 1080x1080 photocard with scaling */
+.pcd-photocard-wrapper {
+  background: transparent;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: none;
+  flex: 1;
+  max-width: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: visible;
+}
+
+.pcd-photocard {
+  font-family: "Noto Sans Bengali", "SolaimanLipi", Arial, sans-serif;
+}
+
+/* Scale down photocard for preview while maintaining 1080x1080 for download */
+.pcd-photocard-with-border {
+  width: 1080px;
+  height: 1080px;
+  transform: scale(0.58);
+  transform-origin: center center;
+  margin: -226px;
+}
+
+.pcd-editor-controls {
+  flex: 1;
+  min-width: 300px;
+  max-width: 450px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.pcd-control-group {
+  margin-bottom: 30px;
+}
+
+.pcd-control-group label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.pcd-control-group input[type="range"] {
+  width: 100%;
+  height: 8px;
+  border-radius: 5px;
+  background: #e0e0e0;
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.pcd-control-group input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #667eea;
+  cursor: pointer;
+}
+
+.pcd-control-group input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #667eea;
+  cursor: pointer;
+  border: none;
+}
+
+.pcd-control-group span {
+  display: inline-block;
+  margin-top: 5px;
+  font-size: 14px;
+  color: #666;
+  font-weight: 600;
+}
+
+.pcd-share-section {
+  padding: 15px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.pcd-share-section label {
+  color: #2c3e50;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.pcd-share-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.pcd-btn-sm {
+  padding: 8px;
+  font-size: 0;
+}
+
+.pcd-btn-sm svg {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+
+.pcd-btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease, background 0.3s ease, color 0.3s ease;
+  background: #6c757d;
+  color: white;
+}
+
+.pcd-btn-icon:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.pcd-btn-facebook {
+  background: #1877f2;
+}
+
+.pcd-btn-facebook:hover {
+  background: #145dbf;
+}
+
+.pcd-btn-instagram {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.pcd-btn-instagram:hover {
+  background: linear-gradient(45deg, #d87b2a 0%, #c95a33 25%, #b91f38 50%, #a91d5a 75%, #991577 100%);
+}
+
+.pcd-btn-twitter {
+  background: #1da1f2;
+}
+
+.pcd-btn-twitter:hover {
+  background: #0d8bd9;
+}
+
+.pcd-btn-linkedin {
+  background: #0077b5;
+}
+
+.pcd-btn-linkedin:hover {
+  background: #005885;
+}
+
+.pcd-btn-whatsapp {
+  background: #25d366;
+}
+
+.pcd-btn-whatsapp:hover {
+  background: #1da851;
+}
+
+.pcd-editor-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.pcd-btn {
+  flex: 1;
+  padding: 15px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pcd-btn-secondary {
+  background: #6c757d;
+  color: white;
+}
+
+.pcd-btn-secondary:hover {
+  background: #5a6268;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(108, 117, 125, 0.4);
+}
+
+.pcd-btn-primary {
+  background: #28a745;
+  color: white;
+}
+
+.pcd-btn-primary:hover {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4);
+}
+
+.pcd-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.pcd-footer-credit {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+  font-size: 14px;
+}
+
+.pcd-loading {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: pcd-spin 1s ease-in-out infinite;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+@keyframes pcd-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Added font-family definitions for all supported fonts */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap");
+
+/* Font family definitions */
+.pcd-title {
+  font-family: "Noto Sans Bengali", "SolaimanLipi", "Kalpurush", "Hind Siliguri", "Mukti", Arial, sans-serif;
+}
+
+/* Removed !important from template styles to allow custom font family to work */
+/* Template-specific styles */
+.pcd-template-custom .pcd-photocard {
+  /* Uses inline styles from admin settings */
+}
+
+.pcd-template-custom .pcd-title {
+  /* Font family is applied via inline style from settings */
+}
+
+/* Added CSS rule for pcd-border-overlay to fix z-index layering - background should be behind content */
+.pcd-border-overlay {
+  z-index: -1 !important;
+  position: absolute !important;
+}
+
+/* Increased thumbnail image width from default to make it larger */
+.pcd-image {
+  width: 100%;
+  max-width: 100%;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Classic Template - Red/Crimson theme */
+.pcd-template-classic .pcd-photocard {
+  box-shadow: 0 10px 30px rgba(196, 30, 58, 0.3);
+}
+
+.pcd-template-classic .pcd-title {
+  /* Font family is applied via inline style from settings */
+}
+
+.pcd-template-classic .pcd-bottom-dots div {
+  background: #c41e3a;
+  animation: pcd-pulse 2s ease-in-out infinite;
+}
+
+.pcd-template-classic .pcd-date {
+  color: #000000;
+}
+
+.pcd-template-classic .pcd-footer-button > div:first-child,
+.pcd-template-classic .pcd-footer-button > div:last-child {
+  background: #c41e3a;
+}
+
+.pcd-template-classic .pcd-footer-button > div:nth-child(2) {
+  background: #c41e3a;
+  color: #ffffff;
+}
+
+.pcd-template-classic .pcd-social-links {
+  background: #c41e3a;
+}
+
+/* Modern Template - Blue theme */
+.pcd-template-modern .pcd-photocard {
+  background: #f8fafc;
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+  border: 2px solid rgba(59, 130, 246, 0.1);
+}
+
+.pcd-template-modern .pcd-title {
+  /* Font family is applied via inline style from settings */
+}
+
+.pcd-template-modern .pcd-image {
+  border-radius: 15px;
+}
+
+.pcd-template-modern .pcd-bottom-dots div {
+  background: #3b82f6;
+}
+
+.pcd-template-modern .pcd-date {
+  color: #1e293b;
+}
+
+.pcd-template-modern .pcd-footer-button > div:first-child,
+.pcd-template-modern .pcd-footer-button > div:last-child {
+  background: #3b82f6;
+}
+
+.pcd-template-modern .pcd-footer-button > div:nth-child(2) {
+  background: #3b82f6;
+  color: #ffffff;
+}
+
+.pcd-template-modern .pcd-social-links {
+  background: #3b82f6;
+}
+
+/* Elegant Template - Gold theme */
+.pcd-template-elegant .pcd-photocard {
+  background: #fefefe;
+  box-shadow: 0 10px 40px rgba(212, 175, 55, 0.3);
+  border: 3px solid rgba(212, 175, 55, 0.2);
+}
+
+.pcd-template-elegant .pcd-title {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  letter-spacing: 0.5px;
+  /* Font family is applied via inline style from settings */
+}
+
+.pcd-template-elegant .pcd-bottom-dots div {
+  background: #d4af37;
+}
+
+.pcd-template-elegant .pcd-footer-button > div:first-child,
+.pcd-template-elegant .pcd-footer-button > div:last-child {
+  background: #d4af37;
+}
+
+.pcd-template-elegant .pcd-footer-button > div:nth-child(2) {
+  background: #d4af37;
+  color: #1a1a1a;
+}
+
+.pcd-template-elegant .pcd-social-links {
+  background: #d4af37;
+}
+
+/* Minimal Template - Black & White theme */
+.pcd-template-minimal .pcd-photocard {
+  background: #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e5e5;
+}
+
+.pcd-template-minimal .pcd-title {
+  /* Font family is applied via inline style from settings */
+}
+
+.pcd-template-minimal .pcd-image {
+  border-radius: 0;
+}
+
+.pcd-template-minimal .pcd-date {
+  color: #000000;
+}
+
+.pcd-template-minimal .pcd-bottom-dots div {
+  background: #000000;
+}
+
+.pcd-template-minimal .pcd-footer-button > div:first-child,
+.pcd-template-minimal .pcd-footer-button > div:last-child {
+  background: #000000;
+}
+
+.pcd-template-minimal .pcd-footer-button > div:nth-child(2) {
+  background: #000000;
+  color: #ffffff;
+}
+
+.pcd-template-minimal .pcd-social-links {
+  background: #000000;
+}
+
+@keyframes pcd-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.1);
+  }
+}
+
+@media (max-width: 768px) {
+  .pcd-editor-container {
+    padding: 20px 10px;
+  }
+
+  .pcd-editor-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .pcd-editor-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .pcd-photocard-wrapper {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    overflow: visible;
+    background: transparent;
+  }
+
+  .pcd-photocard-with-border {
+    transform: scale(0.32);
+    margin: -367px;
+  }
+
+  .pcd-editor-controls {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .pcd-share-section {
+    padding: 15px;
+  }
+
+  .pcd-share-section label {
+    font-size: 15px;
+  }
+
+  .pcd-share-buttons {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .pcd-btn-sm {
+    padding: 10px;
+  }
+
+  .pcd-btn-sm svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .pcd-control-group {
+    margin-bottom: 25px;
+  }
+
+  .pcd-control-group label {
+    font-size: 15px;
+  }
+
+  .pcd-editor-actions {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  .pcd-btn {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 15px;
+  }
+
+  .pcd-download-button {
+    width: 100%;
+    padding: 15px 20px;
+  }
+
+  .pcd-footer-credit {
+    font-size: 13px;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pcd-editor-container {
+    padding: 15px 8px;
+  }
+
+  .pcd-editor-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .pcd-photocard-wrapper {
+    padding: 8px;
+    background: transparent;
+  }
+
+  .pcd-photocard-with-border {
+    transform: scale(0.28);
+    margin: -388px;
+  }
+
+  .pcd-editor-controls {
+    padding: 15px;
+  }
+
+  .pcd-share-section {
+    padding: 12px;
+  }
+
+  .pcd-share-section label {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .pcd-share-buttons {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+
+  .pcd-btn-sm {
+    padding: 8px;
+  }
+
+  .pcd-btn-sm svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .pcd-control-group {
+    margin-bottom: 20px;
+  }
+
+  .pcd-control-group label {
+    font-size: 14px;
+  }
+
+  .pcd-control-group span {
+    font-size: 13px;
+  }
+
+  .pcd-btn {
+    font-size: 14px;
+    padding: 12px 15px;
+  }
+
+  .pcd-editor-actions {
+    gap: 10px;
+    margin-top: 25px;
+  }
+
+  .pcd-footer-credit {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .pcd-editor-container {
+    padding: 10px 5px;
+  }
+
+  .pcd-editor-title {
+    font-size: 18px;
+  }
+
+  .pcd-photocard-wrapper {
+    padding: 5px;
+    background: transparent;
+  }
+
+  .pcd-photocard-with-border {
+    transform: scale(0.25);
+    margin: -405px;
+  }
+
+  .pcd-editor-controls {
+    padding: 12px;
+  }
+
+  .pcd-share-section {
+    padding: 10px;
+  }
+
+  .pcd-share-buttons {
+    gap: 5px;
+  }
+
+  .pcd-btn-sm {
+    padding: 7px;
+  }
+
+  .pcd-control-group {
+    margin-bottom: 18px;
+  }
+
+  .pcd-btn {
+    font-size: 13px;
+    padding: 11px 12px;
+  }
+}
